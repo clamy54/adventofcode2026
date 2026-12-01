@@ -28,3 +28,9 @@ Copy the day's `INPUT.TXT` and `.GLG` files there, then load the solution:
 ```
 RAMENE "PART1
 ```
+
+or, with the English primitive:
+
+```
+LOAD "PART1
+```
