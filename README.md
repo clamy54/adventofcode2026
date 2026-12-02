@@ -1,3 +1,5 @@
+![Advent of Code 2026 in GoLogo](.github/banner.png)
+
 # Advent of Code 2026
 
 [![Language](https://img.shields.io/badge/Language-GoLogo-blue)](https://gologo.be-root.com/)
