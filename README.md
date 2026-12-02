@@ -22,15 +22,7 @@ dayN/
 
 ## Running
 
-GoLogo reads data files from its working directory (`~/Logo/` on Linux/macOS, `Documents\Logo\` on Windows).
-Copy the day's `INPUT.TXT` and `.GLG` files there, then load the solution:
+Requires GoLogo 3.2 or later. Data files are read from the program's folder.
 
-```
-RAMENE "PART1
-```
-
-or, with the English primitive:
-
-```
-LOAD "PART1
-```
+- **VS Code**: install the GoLogo extension, open a `PART1.GLG` and press **F5**.
+- **Command line**: `gologo -file day1/PART1.GLG`
