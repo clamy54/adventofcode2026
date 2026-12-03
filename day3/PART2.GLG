@@ -1,0 +1,24 @@
+DONNE "CARTE LISFICHIER "INPUT.TXT "GRILLE
+DONNE "TAILLE COMPTE LISFICHIER "INPUT.TXT "LIGNES
+DONNE "ARBRES POSITIONS "# :CARTE
+DONNE "TOTAL 0
+POURCHAQUE "P1 :ARBRES [
+  POURCHAQUE "P2 :ARBRES [
+    DONNE [ L1 C1 ] :P1
+    DONNE [ L2 C2 ] :P2
+    DONNE "DL :L2 - :L1
+    DONNE "DC :C2 - :C1
+    SI ET ( :DC > 0 ) ( :DL > -1 ) [
+      DONNE "L3 :L2 + :DC
+      DONNE "C3 :C2 - :DL
+      DONNE "L4 :L1 + :DC
+      DONNE "C4 :C1 - :DL
+      SI ET ( :L3 < :TAILLE + 1 ) ( :C4 > 0 ) [
+        SI ET ( ( ITEMMD ( LISTE :L3 :C3 ) :CARTE ) = "# ) ( ( ITEMMD ( LISTE :L4 :C4 ) :CARTE ) = "# ) [
+          DONNE "TOTAL :TOTAL + 1
+        ]
+      ]
+    ]
+  ]
+]
+ECRIS :TOTAL
