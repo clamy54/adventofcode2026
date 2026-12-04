@@ -1,0 +1,24 @@
+POUR VALIDE :CODE :P
+  LOCAL [ A B ]
+  REPETEPOUR [ I 1 COMPTE :CODE ] [
+    REPETEPOUR [ J 1 COMPTE :CODE ] [
+      DONNE "A ITEM :I :CODE
+      DONNE "B ITEM :J :CODE
+      SI ( MODULO ( :J - :I ) :P ) = 0 [
+        SI ET ( NON :A = "? ) ( NON :B = "? ) [
+          SI NON :A = :B [ RENDS FAUX ]
+        ]
+      ]
+    ]
+  ]
+  RENDS VRAI
+FIN
+
+DONNE "CODES LISFICHIER "INPUT.TXT "LIGNES
+DONNE "TOTAL 0
+POURCHAQUE "CODE :CODES [
+  DONNE "P 1
+  TANTQUE [ NON VALIDE :CODE :P ] [ DONNE "P :P + 1 ]
+  DONNE "TOTAL :TOTAL + :P
+]
+ECRIS :TOTAL
