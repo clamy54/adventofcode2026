@@ -1,0 +1,20 @@
+MAKE "FOREST READFILE "INPUT.TXT "GRID
+MAKE "SIZE COUNT READFILE "INPUT.TXT "LINES
+MAKE "ROWS GROUPBY POSITIONS "# :FOREST [ FIRST :? ]
+MAKE "TOTAL 0
+FOREACH "ROW :ROWS [
+  MAKE "R FIRST :ROW
+  MAKE "COLUMNS MAP ( LAST :ROW ) [ LAST :? ]
+  FOREACH "C1 :COLUMNS [
+    FOREACH "C2 :COLUMNS [
+      MAKE "K :C2 - :C1
+      MAKE "R2 :R + :K
+      IF AND ( :K > 0 ) ( :R2 < :SIZE + 1 ) [
+        IF AND ( ( MDITEM ( LIST :R2 :C1 ) :FOREST ) = "# ) ( ( MDITEM ( LIST :R2 :C2 ) :FOREST ) = "# ) [
+          MAKE "TOTAL :TOTAL + 1
+        ]
+      ]
+    ]
+  ]
+]
+PRINT :TOTAL

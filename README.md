@@ -17,9 +17,11 @@ Each day has its own folder:
 
 ```
 dayN/
-├── PART1.GLG   solution for part 1
-├── PART2.GLG   solution for part 2
-└── INPUT.TXT   puzzle input
+├── PART1.GLG      solution for part 1 (French primitives)
+├── PART2.GLG      solution for part 2 (French primitives)
+├── PART1-EN.GLG   solution for part 1 (English primitives)
+├── PART2-EN.GLG   solution for part 2 (English primitives)
+└── INPUT.TXT      puzzle input
 ```
 
 ## Running

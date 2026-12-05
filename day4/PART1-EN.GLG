@@ -1,0 +1,24 @@
+TO VALID :CODE :P
+  LOCAL [ A B ]
+  FOR [ I 1 COUNT :CODE ] [
+    FOR [ J 1 COUNT :CODE ] [
+      MAKE "A ITEM :I :CODE
+      MAKE "B ITEM :J :CODE
+      IF ( MODULO ( :J - :I ) :P ) = 0 [
+        IF AND ( NOT :A = "? ) ( NOT :B = "? ) [
+          IF NOT :A = :B [ OUTPUT FALSE ]
+        ]
+      ]
+    ]
+  ]
+  OUTPUT TRUE
+END
+
+MAKE "CODES READFILE "INPUT.TXT "LINES
+MAKE "TOTAL 0
+FOREACH "CODE :CODES [
+  MAKE "P 1
+  WHILE [ NOT VALID :CODE :P ] [ MAKE "P :P + 1 ]
+  MAKE "TOTAL :TOTAL + :P
+]
+PRINT :TOTAL

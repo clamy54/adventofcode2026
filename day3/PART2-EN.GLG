@@ -1,0 +1,24 @@
+MAKE "FOREST READFILE "INPUT.TXT "GRID
+MAKE "SIZE COUNT READFILE "INPUT.TXT "LINES
+MAKE "TREES POSITIONS "# :FOREST
+MAKE "TOTAL 0
+FOREACH "P1 :TREES [
+  FOREACH "P2 :TREES [
+    MAKE [ R1 C1 ] :P1
+    MAKE [ R2 C2 ] :P2
+    MAKE "DR :R2 - :R1
+    MAKE "DC :C2 - :C1
+    IF AND ( :DC > 0 ) ( :DR > -1 ) [
+      MAKE "R3 :R2 + :DC
+      MAKE "C3 :C2 - :DR
+      MAKE "R4 :R1 + :DC
+      MAKE "C4 :C1 - :DR
+      IF AND ( :R3 < :SIZE + 1 ) ( :C4 > 0 ) [
+        IF AND ( ( MDITEM ( LIST :R3 :C3 ) :FOREST ) = "# ) ( ( MDITEM ( LIST :R4 :C4 ) :FOREST ) = "# ) [
+          MAKE "TOTAL :TOTAL + 1
+        ]
+      ]
+    ]
+  ]
+]
+PRINT :TOTAL
