@@ -26,7 +26,7 @@ dayN/
 
 ## Running
 
-Requires GoLogo 3.4 or later. Data files are read from the program's folder.
+Requires GoLogo 3.5 or later. Data files are read from the program's folder.
 
 - **VS Code**: install the GoLogo extension, open a `PART1.GLG` and press **F5**.
 - **Command line**: `gologo -file day1/PART1.GLG`
