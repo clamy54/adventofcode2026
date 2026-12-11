@@ -7,6 +7,8 @@
 
 Solutions for Advent of Code 2026 written in GoLogo.
 
+*Because a turtle can help the Elves too :)*
+
 ## Language
 
 [GoLogo](https://gologo.be-root.com/) — a modern bilingual Logo interpreter (French / English).
