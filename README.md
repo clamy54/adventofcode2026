@@ -11,6 +11,11 @@ Solutions for Advent of Code 2026 written in GoLogo.
 
 [GoLogo](https://gologo.be-root.com/) — a modern bilingual Logo interpreter (French / English).
 
+- [Documentation](https://gologo.be-root.com/en/index.html) — GoLogo documentation home
+- [Getting started](https://gologo.be-root.com/en/getting-started.html) — first steps with GoLogo
+- [The Logo language](https://gologo.be-root.com/en/language.html) — low floor, high ceiling, wide walls
+- [Command index](https://gologo.be-root.com/en/index-commands.html) — all commands
+
 ## Structure
 
 Each day has its own folder:
