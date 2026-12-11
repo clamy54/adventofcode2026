@@ -9,14 +9,18 @@ Solutions for Advent of Code 2026 written in GoLogo.
 
 *Because a turtle can help the Elves too :)*
 
+## Advent of Code
+
+[Advent of Code](https://adventofcode.com/) is an advent calendar of programming puzzles created by Eric Wastl. Every day in December, a new puzzle unlocks, told as a story about the Elves preparing Christmas. Each puzzle has two parts and every player gets their own input. 
+
 ## Language
 
-[GoLogo](https://gologo.be-root.com/) — a modern bilingual Logo interpreter (French / English).
+[GoLogo](https://gologo.be-root.com/) is a modern bilingual Logo interpreter (French / English).
 
-- [Documentation](https://gologo.be-root.com/en/index.html) — GoLogo documentation home
-- [Getting started](https://gologo.be-root.com/en/getting-started.html) — first steps with GoLogo
-- [The Logo language](https://gologo.be-root.com/en/language.html) — low floor, high ceiling, wide walls
-- [Command index](https://gologo.be-root.com/en/index-commands.html) — all commands
+- [Documentation](https://gologo.be-root.com/en/index.html): GoLogo documentation home
+- [Getting started](https://gologo.be-root.com/en/getting-started.html): first steps with GoLogo
+- [The Logo language](https://gologo.be-root.com/en/language.html): low floor, high ceiling, wide walls
+- [Command index](https://gologo.be-root.com/en/index-commands.html): all commands
 
 ## Structure
 
